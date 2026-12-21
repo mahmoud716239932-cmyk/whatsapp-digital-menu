@@ -14,6 +14,8 @@
 ---
 
 ## 🛠️ التقنيات المستخدمة
+<img width="1920" height="1080" alt="‏‏لقطة الشاشة (13)" src="https://github.com/user-attachments/assets/fcdbafe8-4cc9-4fd4-bf42-90e5590c4590" />
+<img width="1920" height="1080" alt="‏‏لقطة الشاشة (12)" src="https://github.com/user-attachments/assets/6149fe20-0203-460a-9a09-86663382e2d8" />
 
 * **الواجهة الخلفية (Backend):** PHP 8+ (PDO)
 * **قاعدة البيانات (Database):** MySQL
